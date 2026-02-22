@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\quynhanh_15_n2_testwebcemmery\\ptdc_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|solutionrelative:quynhanh_15_n2_testwebcemmery\\ptdc_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|d:\\kiem_thu_pm\\quynhanh_15_n2_testwebcemmery\\quynhanh_15_n2_testwebcemmery\\testlogin_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|solutionrelative:quynhanh_15_n2_testwebcemmery\\testlogin_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\quynhanh_15_n2_testwebcemmery\\testsearch_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73244709-1DF2-4CB8-A19F-4A73DB2B727C}|QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery.csproj|solutionrelative:quynhanh_15_n2_testwebcemmery\\testsearch_15_quynhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestSearch_15_QuynhAnh.cs",
+              "DocumentMoniker": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\TestSearch_15_QuynhAnh.cs",
+              "RelativeDocumentMoniker": "QuynhAnh_15_N2_TestWebCemmery\\TestSearch_15_QuynhAnh.cs",
+              "ToolTip": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\TestSearch_15_QuynhAnh.cs",
+              "RelativeToolTip": "QuynhAnh_15_N2_TestWebCemmery\\TestSearch_15_QuynhAnh.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAYwDoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T10:59:27.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PTDC_15_QuynhAnh.cs",
+              "DocumentMoniker": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\PTDC_15_QuynhAnh.cs",
+              "RelativeDocumentMoniker": "QuynhAnh_15_N2_TestWebCemmery\\PTDC_15_QuynhAnh.cs",
+              "ToolTip": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\PTDC_15_QuynhAnh.cs",
+              "RelativeToolTip": "QuynhAnh_15_N2_TestWebCemmery\\PTDC_15_QuynhAnh.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAYwF8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T15:44:25.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestLogin_15_QuynhAnh.cs",
+              "DocumentMoniker": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\TestLogin_15_QuynhAnh.cs",
+              "RelativeDocumentMoniker": "QuynhAnh_15_N2_TestWebCemmery\\TestLogin_15_QuynhAnh.cs",
+              "ToolTip": "D:\\Kiem_thu_PM\\QuynhAnh_15_N2_TestWebCemmery\\QuynhAnh_15_N2_TestWebCemmery\\TestLogin_15_QuynhAnh.cs",
+              "RelativeToolTip": "QuynhAnh_15_N2_TestWebCemmery\\TestLogin_15_QuynhAnh.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAIwG0AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T15:58:18.212Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
